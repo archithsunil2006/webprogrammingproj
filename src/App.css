@@ -1,0 +1,372 @@
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.graphBackground {
+  background-image:
+    linear-gradient(to right, rgba(0,0,0,0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0,0,0,0.08) 1px, transparent 1px);
+  background-size: 24px 24px;
+  background-color: #e7f0ff;
+}
+
+.NavigationBar {
+  display: flex;
+  align-items: center;
+  margin: 40px 40px 0px 40px;
+
+  background-color: #e7f0ff;
+  margin-bottom: 0px;
+  border-top-right-radius: 50px;
+  border-top-left-radius: 50px;
+}
+
+.NavigationBar p {
+  margin: 40px 40px;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.NavButtons {
+  margin: auto;
+}
+
+.NavButton {
+  margin-left: 10px;
+  border: none;
+  width: 150px;
+  height: 50px;
+  background-color: transparent;
+  border-radius: 20px;
+  font-size: 20px;
+}
+
+.NavButton:hover{
+  background-color: black;
+  color: white;
+}
+
+.BookButton {
+  margin-left: 10px;
+  margin-top: 20px;
+  border: none;
+  width: 150px;
+  height: 50px;
+  background-color: darkgreen;
+  color: white;
+  border-radius: 20px;
+  font-size: 20px;
+  box-shadow: 0 1px 5px black;
+}
+
+.BookButton:hover {
+  background-color: green;
+}
+
+.BookButton:active {
+  background-color: darkgreen;
+}
+
+.Home {
+  margin: 0 40px 0 40px;
+  background-color: #e7f0ff;
+  border-bottom-right-radius: 50px;
+  border-bottom-left-radius: 50px;
+}
+
+.Home h2 {
+  animation: fadeIn 1s ease-in;
+  margin-top: 0;
+  padding-top: 20px;
+  font-size: 80px;
+  width: 800px;
+}
+
+.Home img {
+  animation: fadeIn 1.5s ease-in;
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+}
+
+.Home p {
+  animation: fadeIn 2s ease-in;
+  font-size: 44px;
+}
+
+.Home1 {
+  margin: 0 40px 40px 40px;
+  background-color: #e7f0ff;
+  border-bottom-right-radius: 50px;
+  border-bottom-left-radius: 50px;
+  padding-bottom: 40px;
+}
+
+.Construction {
+  margin: 0 40px 0 40px;
+  background-color: #e7f0ff;
+  border-bottom-right-radius: 50px;
+  border-bottom-left-radius: 50px;
+}
+
+.Construction1 {
+  margin: 0 40px 40px 40px;
+  background-color: #e7f0ff;
+  border-bottom-right-radius: 50px;
+  border-bottom-left-radius: 50px;
+  padding-bottom: 40px;
+}
+
+.Construction h2 {
+  animation: fadeIn 1s ease-in;
+  margin-top: 0;
+  padding-top: 20px;
+  font-size: 80px;
+  width: 800px;
+}
+
+.Construction img {
+  height: 500px;
+  border-radius: 20px;
+  box-shadow: 0 0px 10px black;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.Container {
+  display: flex;
+  margin-bottom: 100px;
+}
+
+.Container p{
+  margin: auto;
+  font-size: 44px;
+}
+
+.slideLeft {
+  animation: slideInLeft 2s ease-out forwards;
+}
+
+.slideRight {
+  animation: slideInRight 2s ease-out forwards;
+}
+
+.Electrical, .Plumbing, .Remodelling {
+  margin: 0 40px 0 40px;
+  background-color: #e7f0ff;
+  border-bottom-right-radius: 50px;
+  border-bottom-left-radius: 50px;
+}
+
+.Electrical1, .Plumbing1, .Remodelling1 {
+  margin: 0 40px 40px 40px;
+  background-color: #e7f0ff;
+  border-bottom-right-radius: 50px;
+  border-bottom-left-radius: 50px;
+  padding-bottom: 40px;
+}
+
+.Electrical h2, .Plumbing h2, .Remodelling h2 {
+  animation: fadeIn 1s ease-in;
+  margin-top: 0;
+  padding-top: 20px;
+  font-size: 80px;
+  width: 800px;
+}
+
+.Electrical img, .Plumbing img, .Remodelling img {
+  border-radius: 20px;
+  box-shadow: 0 0px 10px black;
+}
+
+.Electrical h3, .Plumbing h3, .Remodelling h3 {
+  font-size:60px;
+}
+
+.Electrical p, .Plumbing p, .Remodelling p {
+  font-size: 44px;
+}
+
+.Electrical li, .Plumbing li, .Remodelling li {
+  font-size: 44px;
+}
+/* BookNow, Admin Login, and Admin Dashboard Styling */
+.BookNow, .AdminLogin, .AdminDashboard {
+  margin: 0 40px 0 40px;
+  background-color: #e7f0ff;
+  border-bottom-right-radius: 50px;
+  border-bottom-left-radius: 50px;
+}
+
+.BookNow1, .AdminLogin1, .AdminDashboard1 {
+  margin: 0 40px 40px 40px;
+  background-color: #e7f0ff;
+  border-bottom-right-radius: 50px;
+  border-bottom-left-radius: 50px;
+  padding-bottom: 40px;
+}
+
+.BookNow h2, .AdminLogin h2, .AdminDashboard h2 {
+  animation: fadeIn 1s ease-in;
+  margin-top: 0;
+  padding-top: 20px;
+  font-size: 80px;
+  width: 800px;
+}
+
+.BookingForm {
+  margin: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.formGroup label {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.formGroup input, .formGroup select, .formGroup textarea {
+  font-size: 24px;
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid gray;
+  width: 50%;   /* 👈 this makes it half size */
+}
+
+.SubmitButton {
+  width: 250px;
+  height: 60px;
+  background-color: darkgreen;
+  color: white;
+  border-radius: 20px;
+  font-size: 24px;
+  font-weight: bold;
+  box-shadow: 0 1px 5px black;
+  border: none;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+.SubmitButton:hover {
+  background-color: green;
+}
+
+.SubmitButton:active {
+  background-color: darkgreen;
+}
+
+.Footer {
+  text-align: center;
+  padding: 40px 0;
+  margin-top: auto;
+}
+
+.AdminLinkButton {
+  background-color: darkgreen;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.AdminLinkButton:hover {
+  background-color: green;
+}
+
+.LogoutButton {
+  background-color: darkred;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 15px 30px;
+  font-size: 24px;
+  font-weight: bold;
+  cursor: pointer;
+  margin: 0 40px 20px 40px;
+  box-shadow: 0 1px 5px black;
+}
+
+.LogoutButton:hover {
+  background-color: red;
+}
+
+.SubmissionsList {
+  margin: 0 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.SubmissionCard {
+  background-color: white;
+  border-radius: 20px;
+  padding: 20px 30px;
+  text-align: left;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.SubmissionCard p {
+  margin: 10px 0;
+  font-size: 24px;
+}
+
+.SpecsBox {
+  background-color: #f5f5f5;
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-style: italic;
+}
+
+.DeleteButton {
+  background-color: darkred;
+  color: white;
+  border: none;
+  border-radius: 15px;
+  padding: 10px 20px;
+  font-size: 18px;
+  cursor: pointer;
+  margin-top: 10px;
+  box-shadow: 0 1px 5px black;
+}
+
+.DeleteButton:hover {
+  background-color: red;
+}
+
+.DeleteButton:active {
+  background-color: darkred;
+}
